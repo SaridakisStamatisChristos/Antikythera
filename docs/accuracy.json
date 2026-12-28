@@ -1,0 +1,455 @@
+{
+ "step": 3.37,
+ "decades": [
+  {
+   "from": 1800,
+   "sunTypical": 2.06,
+   "sunWorst": 3.51,
+   "moonTypical": 9.76,
+   "moonWorst": 12.98
+  },
+  {
+   "from": 1810,
+   "sunTypical": 2.01,
+   "sunWorst": 3.44,
+   "moonTypical": 9.27,
+   "moonWorst": 12.19
+  },
+  {
+   "from": 1820,
+   "sunTypical": 1.95,
+   "sunWorst": 3.36,
+   "moonTypical": 8.8,
+   "moonWorst": 11.69
+  },
+  {
+   "from": 1830,
+   "sunTypical": 1.9,
+   "sunWorst": 3.28,
+   "moonTypical": 8.33,
+   "moonWorst": 11.17
+  },
+  {
+   "from": 1840,
+   "sunTypical": 1.84,
+   "sunWorst": 3.2,
+   "moonTypical": 7.85,
+   "moonWorst": 10.44
+  },
+  {
+   "from": 1850,
+   "sunTypical": 1.79,
+   "sunWorst": 3.13,
+   "moonTypical": 7.37,
+   "moonWorst": 9.9
+  },
+  {
+   "from": 1860,
+   "sunTypical": 1.74,
+   "sunWorst": 3.05,
+   "moonTypical": 6.89,
+   "moonWorst": 9.29
+  },
+  {
+   "from": 1870,
+   "sunTypical": 1.7,
+   "sunWorst": 2.97,
+   "moonTypical": 6.42,
+   "moonWorst": 8.77
+  },
+  {
+   "from": 1880,
+   "sunTypical": 1.65,
+   "sunWorst": 2.89,
+   "moonTypical": 5.94,
+   "moonWorst": 8.14
+  },
+  {
+   "from": 1890,
+   "sunTypical": 1.61,
+   "sunWorst": 2.82,
+   "moonTypical": 5.48,
+   "moonWorst": 7.57
+  },
+  {
+   "from": 1900,
+   "sunTypical": 1.57,
+   "sunWorst": 2.74,
+   "moonTypical": 5,
+   "moonWorst": 6.96
+  },
+  {
+   "from": 1910,
+   "sunTypical": 1.53,
+   "sunWorst": 2.66,
+   "moonTypical": 4.53,
+   "moonWorst": 6.45
+  },
+  {
+   "from": 1920,
+   "sunTypical": 1.5,
+   "sunWorst": 2.58,
+   "moonTypical": 4.06,
+   "moonWorst": 5.84
+  },
+  {
+   "from": 1930,
+   "sunTypical": 1.46,
+   "sunWorst": 2.51,
+   "moonTypical": 3.59,
+   "moonWorst": 5.41
+  },
+  {
+   "from": 1940,
+   "sunTypical": 1.44,
+   "sunWorst": 2.43,
+   "moonTypical": 3.14,
+   "moonWorst": 4.9
+  },
+  {
+   "from": 1950,
+   "sunTypical": 1.41,
+   "sunWorst": 2.35,
+   "moonTypical": 2.69,
+   "moonWorst": 4.59
+  },
+  {
+   "from": 1960,
+   "sunTypical": 1.39,
+   "sunWorst": 2.28,
+   "moonTypical": 2.26,
+   "moonWorst": 4.22
+  },
+  {
+   "from": 1970,
+   "sunTypical": 1.38,
+   "sunWorst": 2.19,
+   "moonTypical": 1.84,
+   "moonWorst": 3.72
+  },
+  {
+   "from": 1980,
+   "sunTypical": 1.36,
+   "sunWorst": 2.12,
+   "moonTypical": 1.48,
+   "moonWorst": 3.46
+  },
+  {
+   "from": 1990,
+   "sunTypical": 1.36,
+   "sunWorst": 2.04,
+   "moonTypical": 1.2,
+   "moonWorst": 3.12
+  },
+  {
+   "from": 2000,
+   "sunTypical": 1.35,
+   "sunWorst": 1.97,
+   "moonTypical": 1.07,
+   "moonWorst": 2.72
+  },
+  {
+   "from": 2010,
+   "sunTypical": 1.35,
+   "sunWorst": 2.01,
+   "moonTypical": 1.14,
+   "moonWorst": 2.89
+  },
+  {
+   "from": 2020,
+   "sunTypical": 1.36,
+   "sunWorst": 2.08,
+   "moonTypical": 1.39,
+   "moonWorst": 3.23
+  },
+  {
+   "from": 2030,
+   "sunTypical": 1.37,
+   "sunWorst": 2.15,
+   "moonTypical": 1.74,
+   "moonWorst": 3.77
+  },
+  {
+   "from": 2040,
+   "sunTypical": 1.38,
+   "sunWorst": 2.24,
+   "moonTypical": 2.15,
+   "moonWorst": 4.1
+  },
+  {
+   "from": 2050,
+   "sunTypical": 1.4,
+   "sunWorst": 2.31,
+   "moonTypical": 2.57,
+   "moonWorst": 4.38
+  },
+  {
+   "from": 2060,
+   "sunTypical": 1.42,
+   "sunWorst": 2.39,
+   "moonTypical": 3.02,
+   "moonWorst": 4.84
+  },
+  {
+   "from": 2070,
+   "sunTypical": 1.45,
+   "sunWorst": 2.47,
+   "moonTypical": 3.48,
+   "moonWorst": 5.26
+  },
+  {
+   "from": 2080,
+   "sunTypical": 1.48,
+   "sunWorst": 2.54,
+   "moonTypical": 3.94,
+   "moonWorst": 5.73
+  },
+  {
+   "from": 2090,
+   "sunTypical": 1.51,
+   "sunWorst": 2.62,
+   "moonTypical": 4.41,
+   "moonWorst": 6.26
+  },
+  {
+   "from": 2100,
+   "sunTypical": 1.55,
+   "sunWorst": 2.69,
+   "moonTypical": 4.88,
+   "moonWorst": 6.78
+  },
+  {
+   "from": 2110,
+   "sunTypical": 1.58,
+   "sunWorst": 2.77,
+   "moonTypical": 5.35,
+   "moonWorst": 7.43
+  },
+  {
+   "from": 2120,
+   "sunTypical": 1.63,
+   "sunWorst": 2.85,
+   "moonTypical": 5.83,
+   "moonWorst": 8.06
+  },
+  {
+   "from": 2130,
+   "sunTypical": 1.67,
+   "sunWorst": 2.94,
+   "moonTypical": 6.31,
+   "moonWorst": 8.64
+  },
+  {
+   "from": 2140,
+   "sunTypical": 1.72,
+   "sunWorst": 3,
+   "moonTypical": 6.78,
+   "moonWorst": 9.18
+  },
+  {
+   "from": 2150,
+   "sunTypical": 1.77,
+   "sunWorst": 3.09,
+   "moonTypical": 7.26,
+   "moonWorst": 9.76
+  },
+  {
+   "from": 2160,
+   "sunTypical": 1.82,
+   "sunWorst": 3.15,
+   "moonTypical": 7.75,
+   "moonWorst": 10.3
+  },
+  {
+   "from": 2170,
+   "sunTypical": 1.87,
+   "sunWorst": 3.24,
+   "moonTypical": 8.22,
+   "moonWorst": 10.95
+  },
+  {
+   "from": 2180,
+   "sunTypical": 1.92,
+   "sunWorst": 3.3,
+   "moonTypical": 8.71,
+   "moonWorst": 11.56
+  },
+  {
+   "from": 2190,
+   "sunTypical": 1.98,
+   "sunWorst": 3.4,
+   "moonTypical": 9.18,
+   "moonWorst": 12.07
+  }
+ ],
+ "eclipses": [
+  {
+   "from": 1800,
+   "to": 1900,
+   "kind": "annular solar",
+   "happened": 77,
+   "signed": 73
+  },
+  {
+   "from": 1800,
+   "to": 1900,
+   "kind": "partial lunar",
+   "happened": 98,
+   "signed": 86
+  },
+  {
+   "from": 1800,
+   "to": 1900,
+   "kind": "partial solar",
+   "happened": 87,
+   "signed": 51
+  },
+  {
+   "from": 1800,
+   "to": 1900,
+   "kind": "penumbral lunar",
+   "happened": 89,
+   "signed": 49
+  },
+  {
+   "from": 1800,
+   "to": 1900,
+   "kind": "total lunar",
+   "happened": 63,
+   "signed": 63
+  },
+  {
+   "from": 1800,
+   "to": 1900,
+   "kind": "total solar",
+   "happened": 78,
+   "signed": 72
+  },
+  {
+   "from": 1900,
+   "to": 2000,
+   "kind": "annular solar",
+   "happened": 72,
+   "signed": 72
+  },
+  {
+   "from": 1900,
+   "to": 2000,
+   "kind": "partial lunar",
+   "happened": 67,
+   "signed": 67
+  },
+  {
+   "from": 1900,
+   "to": 2000,
+   "kind": "partial solar",
+   "happened": 79,
+   "signed": 63
+  },
+  {
+   "from": 1900,
+   "to": 2000,
+   "kind": "penumbral lunar",
+   "happened": 83,
+   "signed": 60
+  },
+  {
+   "from": 1900,
+   "to": 2000,
+   "kind": "total lunar",
+   "happened": 79,
+   "signed": 79
+  },
+  {
+   "from": 1900,
+   "to": 2000,
+   "kind": "total solar",
+   "happened": 75,
+   "signed": 74
+  },
+  {
+   "from": 2000,
+   "to": 2100,
+   "kind": "annular solar",
+   "happened": 69,
+   "signed": 69
+  },
+  {
+   "from": 2000,
+   "to": 2100,
+   "kind": "partial lunar",
+   "happened": 58,
+   "signed": 58
+  },
+  {
+   "from": 2000,
+   "to": 2100,
+   "kind": "partial solar",
+   "happened": 84,
+   "signed": 69
+  },
+  {
+   "from": 2000,
+   "to": 2100,
+   "kind": "penumbral lunar",
+   "happened": 83,
+   "signed": 66
+  },
+  {
+   "from": 2000,
+   "to": 2100,
+   "kind": "total lunar",
+   "happened": 87,
+   "signed": 87
+  },
+  {
+   "from": 2000,
+   "to": 2100,
+   "kind": "total solar",
+   "happened": 73,
+   "signed": 73
+  },
+  {
+   "from": 2100,
+   "to": 2199,
+   "kind": "annular solar",
+   "happened": 83,
+   "signed": 78
+  },
+  {
+   "from": 2100,
+   "to": 2199,
+   "kind": "partial lunar",
+   "happened": 86,
+   "signed": 78
+  },
+  {
+   "from": 2100,
+   "to": 2199,
+   "kind": "partial solar",
+   "happened": 79,
+   "signed": 53
+  },
+  {
+   "from": 2100,
+   "to": 2199,
+   "kind": "penumbral lunar",
+   "happened": 83,
+   "signed": 54
+  },
+  {
+   "from": 2100,
+   "to": 2199,
+   "kind": "total lunar",
+   "happened": 67,
+   "signed": 67
+  },
+  {
+   "from": 2100,
+   "to": 2199,
+   "kind": "total solar",
+   "happened": 69,
+   "signed": 68
+  }
+ ]
+}

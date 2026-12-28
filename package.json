@@ -1,0 +1,33 @@
+{
+  "name": "antikythera",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Type your birthday and turn a working Antikythera mechanism to that sky.",
+  "license": "MIT",
+  "engines": {
+    "node": ">=22"
+  },
+  "scripts": {
+    "dev": "vite",
+    "build": "tsc --noEmit && vite build",
+    "preview": "vite preview --port 4173 --strictPort",
+    "typecheck": "tsc --noEmit",
+    "test": "vitest run",
+    "audit:sky": "node scripts/audit.ts",
+    "e2e": "playwright test"
+  },
+  "dependencies": {
+    "@fontsource/gfs-neohellenic": "^6.0.1",
+    "astronomy-engine": "^2.1.19",
+    "three": "^0.188.0"
+  },
+  "devDependencies": {
+    "@playwright/test": "^1.66.1",
+    "@types/node": "^26.6.12",
+    "@types/three": "^0.188.0",
+    "typescript": "^7.1.2",
+    "vite": "^8.4.6",
+    "vitest": "^5.1.2"
+  }
+}

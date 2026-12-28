@@ -1,0 +1,96 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+    <title>Antikythera: your birthday in bronze gears</title>
+    <meta name="description" content="Type your birthday and a working Antikythera mechanism turns to that day's sky. Pull out a gear and watch it go wrong." />
+    <meta name="theme-color" content="#123c45" />
+    <meta property="og:title" content="Antikythera: your birthday in bronze gears" />
+    <meta property="og:description" content="A 2,000-year-old Greek computer, turning on real tooth counts. Pull out a gear and watch the sky go wrong." />
+    <meta property="og:type" content="website" />
+    <link rel="icon" href="./icon.svg" type="image/svg+xml" />
+  </head>
+  <body>
+    <a class="skip" href="#sky">Skip to the readings</a>
+    <main>
+      <section class="stage" id="stage" aria-label="The machine">
+        <header>
+          <h1>Antikythera</h1>
+          <button type="button" class="ghost-key" id="ghosts" aria-pressed="true">Real sky</button>
+        </header>
+        <canvas id="machine" role="img" aria-label="A bronze gear machine with dials for the Sun, the Moon and eclipses. Everything it shows is written out below."></canvas>
+        <p class="loading" id="loading">Cutting the teeth…</p>
+
+        <div class="card" id="card" hidden></div>
+
+        <form class="ask" id="ask" novalidate>
+          <p>When were you born? A Greek machine more than 2,000 years old will turn to that day.</p>
+          <div class="fields">
+            <label>Day <input id="day" inputmode="numeric" autocomplete="bday-day" maxlength="2" placeholder="14" required /></label>
+            <label>Month <select id="month" autocomplete="bday-month" required></select></label>
+            <label>Year <input id="year" inputmode="numeric" autocomplete="bday-year" maxlength="4" placeholder="1987" required /></label>
+          </div>
+          <p class="error" id="error" role="alert"></p>
+          <button type="submit" class="main">Turn the crank</button>
+        </form>
+
+        <div class="dock" id="dock" hidden>
+          <div class="when">
+            <button type="button" class="date" id="date" aria-label="Change the date"></button>
+            <button type="button" id="run" aria-pressed="false">Let it run</button>
+          </div>
+          <div class="crank">
+            <button type="button" id="back" aria-label="Back one day">−</button>
+            <div class="strip" id="strip" role="slider" tabindex="0" aria-label="Crank. Drag, or use the arrow keys for days and page keys for months"></div>
+            <button type="button" id="forward" aria-label="Forward one day">+</button>
+          </div>
+          <div class="views" role="group" aria-label="Side of the machine">
+            <button type="button" data-view="front" aria-pressed="true">Front</button>
+            <button type="button" data-view="gears" aria-pressed="false">Wheels</button>
+            <button type="button" data-view="back" aria-pressed="false">Back</button>
+          </div>
+        </div>
+      </section>
+
+      <div class="page">
+        <section id="sky" tabindex="-1">
+          <h2 id="headline"></h2>
+          <p id="broken" class="broken" hidden></p>
+          <dl id="readings"></dl>
+          <p id="eclipse" class="eclipse"></p>
+          <div class="actions">
+            <button type="button" id="next">Turn to the next eclipse sign</button>
+            <button type="button" id="share">Copy a link to this</button>
+          </div>
+          <p id="status" role="status"></p>
+        </section>
+
+        <section id="wheels">
+          <h2>Take it apart</h2>
+          <p>Pull a wheel and whatever it drove stops where it stands. Put it back and the machine runs again, but the time it lost stays lost, just as it would in bronze.</p>
+          <div id="trains"></div>
+          <button type="button" id="repair" hidden>Repair and reset everything</button>
+        </section>
+
+        <section id="error-chart">
+          <h2>How wrong is it?</h2>
+          <p id="wrong-now"></p>
+          <figure id="chart"></figure>
+          <p id="eclipse-score"></p>
+        </section>
+
+        <section>
+          <h2>What is real here</h2>
+          <p>Sponge divers found the original in 1901 in a shipwreck off the island of Antikythera. Thirty of its wheels survive, crushed and corroded. This machine uses 29 of them. The thirtieth, with 63 teeth, has no agreed place.</p>
+          <p>Bronze wheels exist. Pale wheels are lost, and were worked out from what the dials must do. Tooth counts on broken wheels are fits to X-ray scans, published by Tony Freeth and colleagues in <a href="https://doi.org/10.1038/nature05357">2006</a> and <a href="https://doi.org/10.1038/nature07130">2008</a>.</p>
+          <p>The original would have drifted hopelessly in 2,000 years. This one was set by hand on the total solar eclipse that crossed Kastellorizo on 29 March 2006. After that, no astronomy goes in. Every pointer moves by tooth counts alone, and the pale blue marks show the real sky from modern calculation.</p>
+          <p>Some of it is modern arrangement: the front is cut away so you can see the wheels, the shafts are placed so that everything meshes without colliding, and the 13-month years are spread evenly. The eclipse dial marks every likely month, while the original skipped solar eclipses Greece could not see. The planets are left out, because almost none of their gearing survives.</p>
+          <p><a href="https://github.com/SaridakisStamatisChristos/Antikythera">Source and tests on GitHub</a></p>
+        </section>
+      </div>
+    </main>
+    <noscript>This machine needs JavaScript to turn.</noscript>
+    <script type="module" src="/src/main.ts"></script>
+  </body>
+</html>
